@@ -1,0 +1,7 @@
+{
+  "name": "skill-matcher",
+  "description": "Reads the descriptions of all your installed skills and recommends the best ones for a given prompt.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": "https://github.com/Hunter1877/skill-matcher"
+}
